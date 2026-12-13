@@ -1,27 +1,37 @@
-<p align="center"><img src="assets/rollmoola-icon.png" alt="滾滾 App 圖示" width="80"></p>
-<h1 align="center">滾滾 4.0</h1>
-<p align="center">日常記帳、旅行分帳，一個 App 搞定。</p>
+# 滾滾｜記帳與分帳
 
-[在 App Store 查看目前上架版本](https://apps.apple.com/tw/app/id6826123474) · [English](README.en.md)
+![滾滾：生活一鍵搞定。離線記帳，旅行分帳，一滾搞定。](assets/showcase/zh-TW/header.png)
 
-## 自動記帳，生活好方便
+記下每天的收入與支出，聚餐或旅行時算清楚誰先付、誰該付多少。滾滾把個人帳本和多人分帳放在同一個 App，讓日常開銷和團體花費各有自己的紀錄。
 
-**4.0 版本預覽** · 把台灣電子發票和選定的付款通知帶進個人帳本，少抄一次金額，也保留每筆紀錄的來源。
+[在 App Store 查看滾滾](https://apps.apple.com/tw/app/id6826123474) · [English](README.en.md)
 
-| iPhone | iPad | iPhone Duo |
-| :---: | :---: | :---: |
-| [<img src="assets/v4.0/zh-TW/iphone-6.9.png" alt="iPhone 上的個人帳本，標示發票和捷徑匯入" width="220">](assets/v4.0/zh-TW/iphone-6.9.png) | [<img src="assets/v4.0/zh-TW/ipad-13.png" alt="iPad 上的每月收支和交易明細" width="245">](assets/v4.0/zh-TW/ipad-13.png) | [<img src="assets/v4.0/zh-TW/iphone-duo-inner.png" alt="iPhone Duo 內螢幕上的個人帳本" width="225">](assets/v4.0/zh-TW/iphone-duo-inner.png) |
+## 滾滾可以幫你做什麼
 
-## 4.0 有什麼新功能
+- **記錄日常收支**。按月查看收入、支出與結餘，依類別了解錢花在哪裡。可以為每筆收支加上備註或收據照片。
+- **分清聚餐、旅行與生活費**。為同一趟旅行建立交通、住宿、餐飲等列表。記下誰先付、哪些人一起分攤，讓滾滾算出應收應付。可以記錄公費的預先出資與補退差額，未結清的金額也能帶到下一個列表查看。常一起分帳的人可加入本機好友、分組或收藏。
+- **拍下收據，少打幾個數字**。在支援的裝置上拍照或選取照片，讓滾滾辨識總額與可讀的品項，確認後直接帶入表單。
+- **看懂花費，出門也能記**。用花費分布與預算進度掌握支出。核心記帳與分帳可離線使用，無須註冊帳號。出國可先下載參考匯率，途中離線換算。
+- **備份和匯出由你選擇**。分帳清單可匯出 Excel，個人帳本與分帳資料可用加密備份保存。可儲存到「檔案」，或在需要時選擇 Google Drive。
+- **選一個看得順眼的主題**。依喜好調整字體大小，切換淺色、深色、粉色、工程師或黃金鼠、灰鼠、海豹等主題。
 
-- **台灣電子發票匯入**。在 Safari 登入財政部電子發票平台並查詢後，用「滾滾發票」延伸功能帶入商家、日期、金額、載具，以及發票提供的品項。
-- **付款通知記帳**。在「捷徑」選擇信用卡、銀行或 LINE Pay 等付款通知來源。匯入的交易會標示來源，通知原文留在「補充說明」。支援以參考匯率換算外幣，並標示原幣金額。
-- **重複紀錄比對與智慧分類**。符合條件的通知和發票可以合併，保留手動修改。同一筆交易可以同時顯示匯入來源和手動更改標籤。Apple Intelligence 可用時，會在裝置上協助分類和辨別促銷通知。
-- **收支編輯更順手**。在金額旁拍攝或選取收據，支援的裝置可用智慧辨識帶入資料。收支明細可排序、查看交易時間和左滑刪除。
-- **月度比較與年度統計**。比較前一個月和去年同月的收支、查看全年每月支出，並找出連續三個月出現的可能固定花費。
+## 自動記帳與新版統計預覽
 
-## 開始使用
+用 Safari 延伸功能匯入台灣電子發票，或用「捷徑」將選定的交易通知帶進個人帳本。匯入會標記資料來源、比對可能重複的交易，並保留你手動修改的內容。支援且已啟用 Apple Intelligence 的裝置可協助分類。捷徑可用的通知觸發條件依 iOS 版本而異。
 
-在個人帳本的「設定」開啟「自動記帳」。匯入台灣電子發票請啟用 Safari 延伸功能。付款通知請在「捷徑」建立自動化，並選擇要記帳的來源。通知觸發條件依 iOS 版本而異，可匯入的內容也取決於通知格式。
+新版統計可比較上月與去年同月的收支、查看年度支出分布，並找出近三個月都出現的花費。
 
-[所有繁中宣傳圖尺寸](assets/v4.0/zh-TW) · [所有英文宣傳圖尺寸](assets/v4.0/en-US)
+## 畫面一覽
+
+<p align="center">
+  <a href="assets/showcase/zh-TW/02-ledgers.png"><img src="assets/showcase/zh-TW/02-ledgers.png" width="214" alt="個人記帳與旅行分帳"></a>
+  <a href="assets/showcase/zh-TW/03-receipt.png"><img src="assets/showcase/zh-TW/03-receipt.png" width="214" alt="收據品項與金額辨識"></a>
+  <a href="assets/showcase/zh-TW/06-auto-bookkeeping.png"><img src="assets/showcase/zh-TW/06-auto-bookkeeping.png" width="214" alt="自動記帳預覽，顯示發票及捷徑匯入"></a>
+</p>
+<p align="center">
+  <a href="assets/showcase/zh-TW/04-offline.png"><img src="assets/showcase/zh-TW/04-offline.png" width="214" alt="離線新增支出"></a>
+  <a href="assets/showcase/zh-TW/05-tools.png"><img src="assets/showcase/zh-TW/05-tools.png" width="214" alt="花費統計、Excel 匯出與備份工具"></a>
+  <a href="assets/showcase/zh-TW/01-themes.png"><img src="assets/showcase/zh-TW/01-themes.png" width="214" alt="海豹、黃金鼠和工程師主題"></a>
+</p>
+
+[App 支援](https://alwayssplit-98c13.web.app/support.html) · [隱私權政策](https://alwayssplit-98c13.web.app/privacy.html) · [東京鐵塔照片來源](https://commons.wikimedia.org/wiki/File:Tokyo_Tower_at_night_from_Shibuya_Stream.jpg)

@@ -1,27 +1,37 @@
-<p align="center"><img src="assets/rollmoola-icon.png" alt="RollMoola app icon" width="80"></p>
-<h1 align="center">RollMoola 4.0</h1>
-<p align="center">Track everyday spending and split trip expenses in one app.</p>
+# RollMoola | Track and split expenses
 
-[See the current version on the App Store](https://apps.apple.com/us/app/rollmoola-expense-tracker/id6826123474) · [繁體中文](README.md)
+![RollMoola: Life in one tap. Track offline. Split trips. Roll with it.](assets/showcase/en-US/header.png)
 
-## Track expenses automatically
+Keep track of everyday income and spending, then work out who paid and who owes what after a meal or a trip. RollMoola gives your personal finances and shared expenses their own ledgers in one app.
 
-**Version 4.0 preview** · Add Taiwan e-invoices and selected payment notifications to your personal ledger, with a source label on each imported entry.
+[Find RollMoola on the App Store](https://apps.apple.com/us/app/rollmoola-expense-tracker/id6826123474) · [繁體中文](README.md)
 
-| iPhone | iPad | iPhone Duo |
-| :---: | :---: | :---: |
-| [<img src="assets/v4.0/en-US/iphone-6.9.png" alt="iPhone ledger showing entries imported from invoices and Shortcuts" width="220">](assets/v4.0/en-US/iphone-6.9.png) | [<img src="assets/v4.0/en-US/ipad-13.png" alt="Monthly balances and transactions on iPad" width="245">](assets/v4.0/en-US/ipad-13.png) | [<img src="assets/v4.0/en-US/iphone-duo-inner.png" alt="Personal ledger on the iPhone Duo inner display" width="225">](assets/v4.0/en-US/iphone-duo-inner.png) |
+## What you can do with RollMoola
 
-## What’s new in 4.0
+- **Track your everyday finances.** See monthly income, spending, and balances, and check where your money goes by category. Add notes and receipt photos to individual transactions.
+- **Split meals, trips, and shared bills.** Organize a trip into lists for transport, hotels, or meals. Record who paid and who took part, and let RollMoola calculate each balance. Track contributions to a shared fund, work out refunds or shortfalls, and see unpaid balances in the next list. Save the people you split with often as local friends, with groups and favorites.
+- **Scan receipts.** On supported devices, take or choose a photo to fill in the total and recognizable line items. Review them before saving.
+- **Understand your spending and keep tracking offline.** Use spending breakdowns and budget progress to review expenses. Core tracking and splitting work offline without an account. Download reference exchange rates before a trip to convert currencies offline.
+- **Choose how to back up and export.** Export shared ledgers to Excel and keep an encrypted backup of your personal and shared records. Save to Files or choose Google Drive when you need it.
+- **Make it look like yours.** Adjust text size and switch between light, dark, pink, Engineer, Golden Hamster, Gray Hamster, and Seal themes.
 
-- **Import Taiwan e-invoices.** Sign in to Taiwan’s e-invoice portal in Safari and use the RollMoola extension to bring in merchants, dates, amounts, carrier information, and available line items.
-- **Record payments with Shortcuts.** Choose notification sources such as your credit card, bank, or LINE Pay. Imported entries retain the original message in Notes. RollMoola can convert foreign-currency transactions at a reference rate and show the original amount.
-- **Match and categorize imported entries.** Merge matching notifications and invoices while keeping your manual edits and source labels. When Apple Intelligence is available, it helps categorize transactions and identify promotional messages on your device.
-- **Edit transactions faster.** Add a receipt photo next to the amount and use receipt recognition on supported devices. Sort your transaction list, check transaction times, or swipe left to delete an entry.
-- **See spending across months.** Compare income and expenses with the previous month and the same month last year. View a yearly spending chart and see which expenses appeared in each of the last three months.
+## Preview automatic entries and new reports
 
-## Getting started
+Import Taiwan e-invoices with the Safari extension, or send selected transaction notifications to your personal ledger with Shortcuts. Imported entries show their source, check for possible duplicates, and preserve manual edits. Apple Intelligence can assist with categorization when available and enabled. Shortcuts notification triggers vary by iOS version.
 
-Turn on **Automatic Entries** in your personal ledger settings. Use the Safari extension to import Taiwan e-invoices. For payment notifications, set up an automation in Shortcuts and choose the sources you want to record. Available triggers depend on your iOS version, and the details RollMoola can import depend on the notification format.
+The updated reports compare income and spending with last month and the same month last year. They also chart annual spending and highlight expenses that appeared in each of the last three months.
 
-[All English image sizes](assets/v4.0/en-US) · [All Traditional Chinese image sizes](assets/v4.0/zh-TW)
+## See RollMoola in action
+
+<p align="center">
+  <a href="assets/showcase/en-US/02-ledgers.png"><img src="assets/showcase/en-US/02-ledgers.png" width="214" alt="Personal tracking and shared trip expenses"></a>
+  <a href="assets/showcase/en-US/03-receipt.png"><img src="assets/showcase/en-US/03-receipt.png" width="214" alt="Receipt scanning for prices and line items"></a>
+  <a href="assets/showcase/en-US/06-auto-bookkeeping.png"><img src="assets/showcase/en-US/06-auto-bookkeeping.png" width="214" alt="Automatic entries preview with invoice and Shortcuts imports"></a>
+</p>
+<p align="center">
+  <a href="assets/showcase/en-US/04-offline.png"><img src="assets/showcase/en-US/04-offline.png" width="214" alt="Adding an expense offline"></a>
+  <a href="assets/showcase/en-US/05-tools.png"><img src="assets/showcase/en-US/05-tools.png" width="214" alt="Spending insights, Excel exports, and backup tools"></a>
+  <a href="assets/showcase/en-US/01-themes.png"><img src="assets/showcase/en-US/01-themes.png" width="214" alt="Seal, Golden Hamster, and Engineer themes"></a>
+</p>
+
+[App support](https://alwayssplit-98c13.web.app/support.html) · [Privacy policy](https://alwayssplit-98c13.web.app/privacy.html) · [Tokyo Tower photo credit](https://commons.wikimedia.org/wiki/File:Tokyo_Tower_at_night_from_Shibuya_Stream.jpg)
